@@ -1,0 +1,206 @@
+/* ESTILO GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #FAF5FF;
+  color: #4A044E;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #6B21A8, #9333EA);
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+header .logo img {
+  width: 40px;
+}
+
+header h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 32px;
+  color: #F9A8D4;
+}
+
+header input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 18px;
+  border: none;
+}
+
+/* BOAS-VINDAS */
+.welcome {
+  padding: 20px;
+  background: linear-gradient(90deg, #C084FC, #E879F9);
+  text-align: center;
+  color: white;
+}
+
+/* LISTA DE PRODUTOS */
+.product-list {
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+/* CARTÃO DO PRODUTO */
+.product {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 120px; /* menor */
+  object-fit: contain;
+  background: #f3e8ff;
+  border-radius: 10px;
+}
+
+.product h3 {
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+.product p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.product button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 18px;
+  background: #9333EA;
+  color: white;
+  border: none;
+  margin-top: 6px;
+}
+
+/* BOTÃO REMOVER */
+.remove-btn {
+  background: #EF4444;
+  margin-top: 5px;
+  color: white;
+  border-radius: 18px;
+  width: 100%;
+  padding: 8px;
+}
+
+/* RODAPÉ */
+footer {
+  background: #6B21A8;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+footer button {
+  background: #F9A8D4;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 18px;
+  color: #4A044E;
+}
+
+/* PAINEL ADMIN */
+.admin-panel {
+  display: none;
+  padding: 20px;
+  background: #EDE9FE;
+}
+
+.admin-panel.active {
+  display: block;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: white;
+  width: 90%;
+  max-width: 350px;
+  margin: 20% auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* BOTÃO VOLTAR */
+.back-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #9333ea;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.back-btn:hover {
+  background: #7e22ce;
+}
+
+/* MODAL SENHA */
+.modal-content input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #aaa;
+  margin: 10px auto;
+  /* MODAL DE IMAGEM */
+.image-modal-content {
+  background: none;
+  width: 100%;
+  max-width: 500px;
+  margin: 20% auto;
+  text-align: center;
+}
+
+#image-view {
+  width: 90%;
+  border-radius: 10px;
+}
+
+#close-image {
+  color: white;
+  font-size: 35px;
+  float: right;
+  margin-right: 20px;
+  cursor: pointer;
+
+}
